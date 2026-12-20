@@ -1,7 +1,7 @@
 # Video store: Django CRUD app with Docker, Jenkins and Kubernetes
 
 A small Django app for keeping a list of movies (title, two actors, director, genre, release year) with
-create, view, edit and delete pages. It was used in my software tools lab at AUB (fall 2026) as the app to
+create, view, edit and delete pages. It was the app for a series of AUB lab exercises in fall 2025 on how to
 containerize with Docker, run as several containers with Docker Compose, and build and deploy to Minikube
 from a Jenkins pipeline.
 
